@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="India's Education Pressure Economy - a visual brief across data, semiotic and psychological-behavioural lenses.">
+  <meta property="og:title" content="India's Education Pressure Economy">
+  <meta property="og:description" content="A combined visual brief across three analytical lenses: data, semiotics and behavioural psychology.">
+  <meta property="og:image" content="assets/pages/page-01.webp">
+  <title>India's Education Pressure Economy | Visual Brief</title>
+  <style>
+    :root {
+      --navy:#071f49; --navy2:#0b2f6b; --orange:#f58220; --green:#2f6f3e; --cream:#fbf8f1; --ink:#152033; --muted:#667085; --line:#d9dee7;
+      --max:1180px;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:linear-gradient(180deg,#ffffff 0%,#f8f6f0 100%); }
+    a { color:inherit; text-decoration:none; }
+    .topbar { position:sticky; top:0; z-index:10; backdrop-filter: blur(16px); background:rgba(255,255,255,.88); border-bottom:1px solid rgba(7,31,73,.12); }
+    .topbar-inner { max-width:var(--max); margin:auto; display:flex; gap:18px; align-items:center; justify-content:space-between; padding:12px 18px; }
+    .brand { font-weight:900; color:var(--navy); letter-spacing:-.02em; }
+    .nav { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    .nav a { font-weight:700; font-size:13px; color:var(--navy); padding:8px 10px; border-radius:999px; }
+    .nav a:hover { background:#eef3fb; }
+    .download { background:var(--orange)!important; color:white!important; box-shadow:0 8px 24px rgba(245,130,32,.25); }
+    .hero { max-width:var(--max); margin:0 auto; padding:56px 18px 24px; display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; }
+    .eyebrow { color:var(--orange); text-transform:uppercase; letter-spacing:.13em; font-size:13px; font-weight:900; margin:0 0 10px; }
+    h1 { font-size:clamp(42px,8vw,84px); line-height:.92; letter-spacing:-.055em; color:var(--navy); margin:0; text-transform:uppercase; }
+    .hero p.lead { font-size:clamp(18px,2.4vw,24px); line-height:1.35; margin:22px 0; color:#23314d; max-width:760px; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:999px; font-weight:900; padding:13px 18px; border:1px solid transparent; }
+    .button.primary { background:var(--navy); color:white; }
+    .button.secondary { background:white; color:var(--navy); border-color:#cbd5e1; }
+    .hero-preview { background:var(--navy); border-radius:28px; padding:14px; transform:rotate(1deg); box-shadow:0 30px 80px rgba(7,31,73,.22); }
+    .hero-preview img { display:block; width:100%; height:auto; border-radius:18px; background:white; }
+    .lenses { max-width:var(--max); margin:0 auto; padding:18px; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .lens-card { background:white; border:1px solid #e6e8ef; border-radius:22px; padding:20px; min-height:154px; box-shadow:0 10px 30px rgba(7,31,73,.05); transition:.2s ease; }
+    .lens-card:hover { transform:translateY(-3px); box-shadow:0 16px 42px rgba(7,31,73,.12); border-color:#cbd5e1; }
+    .lens-card span { display:block; font-size:20px; color:var(--navy); font-weight:900; line-height:1.1; margin-bottom:12px; }
+    .lens-card small { display:block; color:#556070; line-height:1.42; font-weight:600; }
+    .section-block { max-width:var(--max); margin:34px auto 0; padding:20px 18px; }
+    .section-heading { border-left:8px solid var(--orange); background:rgba(255,255,255,.78); border-radius:0 24px 24px 0; padding:22px 24px; box-shadow:0 8px 26px rgba(7,31,73,.06); }
+    .section-heading h2 { margin:0; font-size:clamp(30px,5vw,56px); line-height:1; letter-spacing:-.04em; color:var(--navy); }
+    .section-heading p:not(.eyebrow) { color:#4b5563; font-size:17px; line-height:1.45; max-width:920px; margin:12px 0 0; }
+    .page-grid { margin-top:18px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    .page-card { background:#fff; border:1px solid #e1e6ef; border-radius:24px; padding:10px; margin:0; box-shadow:0 12px 34px rgba(7,31,73,.08); overflow:hidden; }
+    .page-card img { display:block; width:100%; height:auto; border-radius:18px; background:#fff; cursor:zoom-in; }
+    .page-card figcaption { font-weight:800; color:var(--muted); font-size:12px; padding:10px 6px 4px; }
+    .footer { max-width:var(--max); margin:54px auto 0; padding:26px 18px 48px; color:#667085; border-top:1px solid #e6e8ef; }
+    .footer strong { color:var(--navy); }
+    .lightbox { position:fixed; inset:0; background:rgba(5,13,29,.88); display:none; align-items:center; justify-content:center; z-index:99; padding:20px; }
+    .lightbox.open { display:flex; }
+    .lightbox img { max-width:min(96vw,900px); max-height:92vh; border-radius:12px; box-shadow:0 30px 80px rgba(0,0,0,.4); background:white; }
+    .lightbox button { position:absolute; top:18px; right:18px; border:0; background:#fff; color:#071f49; border-radius:999px; font-weight:900; padding:10px 14px; cursor:pointer; }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns:1fr; padding-top:36px; }
+      .hero-preview { transform:none; max-width:520px; margin:auto; }
+      .lenses { grid-template-columns:1fr; }
+      .page-grid { grid-template-columns:1fr; }
+      .nav { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Education Pressure Economy</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#data">Data</a>
+        <a href="#semiotic">Semiotics</a>
+        <a href="#psychological">Psychology</a>
+        <a class="download" href="assets/India_Education_Pressure_Economy_Three_Analytical_Lenses_Combined.pdf" download>Download PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Three analytical lenses</p>
+        <h1>India's Education Pressure Economy</h1>
+        <p class="lead">A visual brief on how student pressure in India must be understood through data, symbols, and behavioural conditioning - not through one exam, one tragedy, or one political argument alone.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#data">Start reading</a>
+          <a class="button secondary" href="assets/India_Education_Pressure_Economy_Three_Analytical_Lenses_Combined.pdf" download>Download full PDF</a>
+        </div>
+      </div>
+      <div class="hero-preview">
+        <img src="assets/pages/page-01.webp" alt="Cover page preview">
+      </div>
+    </section>
+
+    <section class="lenses" aria-label="Analytical lenses">
+      <a class="lens-card" href="#data"><span>I. Data / Longitudinal Analysis</span><small>Student suicide trends, education expansion, coaching markets, exam funnels and the post-1991 pressure economy.</small></a><a class="lens-card" href="#semiotic"><span>II. Semiotic Discourse Analysis</span><small>How education became a sign-system of status, honour, intelligence, mobility and social legitimacy.</small></a><a class="lens-card" href="#psychological"><span>III. Psychological & Behavioural Analysis</span><small>The conditioning architecture: theories, reinforcement tools, advertising, parents, digital platforms and FOMO.</small></a>
+    </section>
+
+    
+    <section id="overview" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Combined brief</p>
+        <h2>Overview</h2>
+        <p>The combined visual brief organised across three analytical lenses.</p>
+      </div>
+      <div class="page-grid">
+        
+        <figure class="page-card" data-page="1">
+          <img loading="lazy" src="assets/pages/page-01.webp" alt="Page 1: Overview" width="576" height="720">
+          <figcaption>Page 01</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="data" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Analytical lens</p>
+        <h2>I. Data / Longitudinal Analysis</h2>
+        <p>Student suicide trends, education expansion, coaching markets, exam funnels and the post-1991 pressure economy.</p>
+      </div>
+      <div class="page-grid">
+        
+        <figure class="page-card" data-page="2">
+          <img loading="lazy" src="assets/pages/page-02.webp" alt="Page 2: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 02</figcaption>
+        </figure>
+        <figure class="page-card" data-page="3">
+          <img loading="lazy" src="assets/pages/page-03.webp" alt="Page 3: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 03</figcaption>
+        </figure>
+        <figure class="page-card" data-page="4">
+          <img loading="lazy" src="assets/pages/page-04.webp" alt="Page 4: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 04</figcaption>
+        </figure>
+        <figure class="page-card" data-page="5">
+          <img loading="lazy" src="assets/pages/page-05.webp" alt="Page 5: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 05</figcaption>
+        </figure>
+        <figure class="page-card" data-page="6">
+          <img loading="lazy" src="assets/pages/page-06.webp" alt="Page 6: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 06</figcaption>
+        </figure>
+        <figure class="page-card" data-page="7">
+          <img loading="lazy" src="assets/pages/page-07.webp" alt="Page 7: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 07</figcaption>
+        </figure>
+        <figure class="page-card" data-page="8">
+          <img loading="lazy" src="assets/pages/page-08.webp" alt="Page 8: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 08</figcaption>
+        </figure>
+        <figure class="page-card" data-page="9">
+          <img loading="lazy" src="assets/pages/page-09.webp" alt="Page 9: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 09</figcaption>
+        </figure>
+        <figure class="page-card" data-page="10">
+          <img loading="lazy" src="assets/pages/page-10.webp" alt="Page 10: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 10</figcaption>
+        </figure>
+        <figure class="page-card" data-page="11">
+          <img loading="lazy" src="assets/pages/page-11.webp" alt="Page 11: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 11</figcaption>
+        </figure>
+        <figure class="page-card" data-page="12">
+          <img loading="lazy" src="assets/pages/page-12.webp" alt="Page 12: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 12</figcaption>
+        </figure>
+        <figure class="page-card" data-page="13">
+          <img loading="lazy" src="assets/pages/page-13.webp" alt="Page 13: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 13</figcaption>
+        </figure>
+        <figure class="page-card" data-page="14">
+          <img loading="lazy" src="assets/pages/page-14.webp" alt="Page 14: I. Data / Longitudinal Analysis" width="576" height="720">
+          <figcaption>Page 14</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="semiotic" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Analytical lens</p>
+        <h2>II. Semiotic Discourse Analysis</h2>
+        <p>How education became a sign-system of status, honour, intelligence, mobility and social legitimacy.</p>
+      </div>
+      <div class="page-grid">
+        
+        <figure class="page-card" data-page="15">
+          <img loading="lazy" src="assets/pages/page-15.webp" alt="Page 15: II. Semiotic Discourse Analysis" width="576" height="720">
+          <figcaption>Page 15</figcaption>
+        </figure>
+        <figure class="page-card" data-page="16">
+          <img loading="lazy" src="assets/pages/page-16.webp" alt="Page 16: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 16</figcaption>
+        </figure>
+        <figure class="page-card" data-page="17">
+          <img loading="lazy" src="assets/pages/page-17.webp" alt="Page 17: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 17</figcaption>
+        </figure>
+        <figure class="page-card" data-page="18">
+          <img loading="lazy" src="assets/pages/page-18.webp" alt="Page 18: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 18</figcaption>
+        </figure>
+        <figure class="page-card" data-page="19">
+          <img loading="lazy" src="assets/pages/page-19.webp" alt="Page 19: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 19</figcaption>
+        </figure>
+        <figure class="page-card" data-page="20">
+          <img loading="lazy" src="assets/pages/page-20.webp" alt="Page 20: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 20</figcaption>
+        </figure>
+        <figure class="page-card" data-page="21">
+          <img loading="lazy" src="assets/pages/page-21.webp" alt="Page 21: II. Semiotic Discourse Analysis" width="1122" height="1402">
+          <figcaption>Page 21</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="psychological" class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">Analytical lens</p>
+        <h2>III. Psychological & Behavioural Analysis</h2>
+        <p>The conditioning architecture: theories, reinforcement tools, advertising, parents, digital platforms and FOMO.</p>
+      </div>
+      <div class="page-grid">
+        
+        <figure class="page-card" data-page="22">
+          <img loading="lazy" src="assets/pages/page-22.webp" alt="Page 22: III. Psychological & Behavioural Analysis" width="576" height="720">
+          <figcaption>Page 22</figcaption>
+        </figure>
+        <figure class="page-card" data-page="23">
+          <img loading="lazy" src="assets/pages/page-23.webp" alt="Page 23: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 23</figcaption>
+        </figure>
+        <figure class="page-card" data-page="24">
+          <img loading="lazy" src="assets/pages/page-24.webp" alt="Page 24: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 24</figcaption>
+        </figure>
+        <figure class="page-card" data-page="25">
+          <img loading="lazy" src="assets/pages/page-25.webp" alt="Page 25: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 25</figcaption>
+        </figure>
+        <figure class="page-card" data-page="26">
+          <img loading="lazy" src="assets/pages/page-26.webp" alt="Page 26: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 26</figcaption>
+        </figure>
+        <figure class="page-card" data-page="27">
+          <img loading="lazy" src="assets/pages/page-27.webp" alt="Page 27: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 27</figcaption>
+        </figure>
+        <figure class="page-card" data-page="28">
+          <img loading="lazy" src="assets/pages/page-28.webp" alt="Page 28: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 28</figcaption>
+        </figure>
+        <figure class="page-card" data-page="29">
+          <img loading="lazy" src="assets/pages/page-29.webp" alt="Page 29: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 29</figcaption>
+        </figure>
+        <figure class="page-card" data-page="30">
+          <img loading="lazy" src="assets/pages/page-30.webp" alt="Page 30: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 30</figcaption>
+        </figure>
+        <figure class="page-card" data-page="31">
+          <img loading="lazy" src="assets/pages/page-31.webp" alt="Page 31: III. Psychological & Behavioural Analysis" width="1122" height="1402">
+          <figcaption>Page 31</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Note:</strong> This is a static microsite. It can be hosted as-is on Netlify, Vercel, GitHub Pages, Cloudflare Pages, or any simple web server.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Image preview">
+    <button type="button" id="closeLightbox">Close</button>
+    <img id="lightboxImage" src="" alt="Expanded page preview">
+  </div>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    document.querySelectorAll('.page-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImage.src = img.src;
+        lightbox.classList.add('open');
+      });
+    });
+    document.getElementById('closeLightbox').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+  </script>
+</body>
+</html>
